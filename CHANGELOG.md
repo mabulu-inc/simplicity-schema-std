@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-14
+
 ### Changed
 
 - Maintenance release with **no behavior changes**: the published schema is the
@@ -78,7 +80,8 @@ set; refusing to write to <schema>.<table>` with a hint, so a forgotten
   schema-flow `imports` + `params` against a throwaway Postgres (docker
   compose), asserting both structure and audit/timestamp/soft-delete behavior.
 
-[Unreleased]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.0.2...v0.1.0
 [0.0.2]: https://github.com/mabulu-inc/simplicity-schema-std/compare/v0.0.1...v0.0.2
