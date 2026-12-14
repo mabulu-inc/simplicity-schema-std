@@ -54,17 +54,17 @@
   },
   "devDependencies": {
     "@release-it/keep-a-changelog": "^8.0.1",
-    "@smplcty/schema-flow": "^0.26.0",
-    "@types/node": "^26.6.6",
+    "@smplcty/schema-flow": "^0.26.1",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.0",
     "pg": "^8.23.1",
-    "prettier": "^3.9.10",
-    "release-it": "^21.1.2",
+    "prettier": "^3.10.3",
+    "release-it": "^21.2.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
   }
 }
